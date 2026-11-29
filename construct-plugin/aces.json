@@ -22,6 +22,9 @@
 				"id": "is-running-under-proton",
 				"scriptName": "IsRunningUnderProton"
 			}, {
+				"id": "is-steam-in-big-picture-mode",
+				"scriptName": "IsSteamInBigPictureMode"
+			}, {
 				"id": "on-overlay-shown",
 				"isDeprecated": true,
 				"scriptName": "OnGameOverlayShown",

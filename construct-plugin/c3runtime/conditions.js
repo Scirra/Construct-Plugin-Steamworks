@@ -22,6 +22,9 @@ C3.Plugins.Steamworks_Ext.Cnds =
         IsRunningUnderProton() {
             return this.isRunningUnderProton;
         },
+        IsSteamInBigPictureMode() {
+            return this.isSteamInBigPictureMode;
+        },
         OnGameOverlayShown() {
             return true;
         },
