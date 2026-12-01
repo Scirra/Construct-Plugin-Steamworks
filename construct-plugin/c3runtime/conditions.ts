@@ -37,6 +37,11 @@ C3.Plugins.Steamworks_Ext.Cnds =
 		return this.isRunningUnderProton;
 	},
 
+	IsSteamInBigPictureMode(this: SDKInstanceClass)
+	{
+		return this.isSteamInBigPictureMode;
+	},
+
 	OnGameOverlayShown(this: SDKInstanceClass)
 	{
 		return true;

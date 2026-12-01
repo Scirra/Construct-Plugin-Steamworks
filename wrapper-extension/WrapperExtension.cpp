@@ -429,6 +429,7 @@ void WrapperExtension::OnInitMessage(double asyncId)
 			{ "isRunningOnSteamHardware",	static_cast<double>(SteamUtils()->IsRunningOnSteamHardware()) },
 			
 			{ "isRunningUnderProton",		SteamUtils()->IsRunningUnderProton() },
+			{ "isSteamInBigPictureMode",	SteamUtils()->IsSteamInBigPictureMode() },
 
 			{ "personaName",				SteamFriends()->GetPersonaName() },
 			{ "accountId",					static_cast<double>(steamId.GetAccountID()) },

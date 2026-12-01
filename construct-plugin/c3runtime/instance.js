@@ -20,6 +20,7 @@ class Steamworks_ExtInstance extends globalThis.ISDKInstanceBase {
     // Note the array STEAM_HARDWARE_TYPES must also match this.
     #isRunningOnSteamHardware = 0;
     #isRunningUnderProton = false;
+    #isSteamInBigPictureMode = false;
     #accountId = 0;
     #steamId64Bit = "";
     #staticAccountKey = "";
@@ -90,6 +91,7 @@ class Steamworks_ExtInstance extends globalThis.ISDKInstanceBase {
             this.#steamMode = result["steamMode"];
             this.#isRunningOnSteamHardware = result["isRunningOnSteamHardware"];
             this.#isRunningUnderProton = result["isRunningUnderProton"];
+            this.#isSteamInBigPictureMode = result["isSteamInBigPictureMode"];
             this.#personaName = result["personaName"];
             this.#accountId = result["accountId"];
             this.#steamId64Bit = result["steamId64Bit"];
@@ -261,6 +263,9 @@ class Steamworks_ExtInstance extends globalThis.ISDKInstanceBase {
     }
     get isRunningUnderProton() {
         return this.#isRunningUnderProton;
+    }
+    get isSteamInBigPictureMode() {
+        return this.#isSteamInBigPictureMode;
     }
     get personaName() {
         return this.#personaName;

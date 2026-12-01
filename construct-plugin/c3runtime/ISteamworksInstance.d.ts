@@ -38,6 +38,7 @@ declare class ISteamworksInstance {
 
     readonly runningOnSteamHardware: SteamworksSteamHardwareType;
     readonly isRunningUnderProton: boolean;
+    readonly isSteamInBigPictureMode: boolean;
     readonly personaName: string;
     readonly accountId: number;
     readonly steamId64Bit: string;

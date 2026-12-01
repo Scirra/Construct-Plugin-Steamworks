@@ -61,6 +61,11 @@
 						"display-text": "Is running under Proton",
 						"description": "Checks if the game is running under the Proton compatibility layer on Linux."
 					},
+					"is-steam-in-big-picture-mode": {
+						"list-name": "Is Steam in Big Picture mode",
+						"display-text": "Is Steam in Big Picture mode",
+						"description": "Checks if Steam launched the game in Big Picture mode."
+					},
 					"on-overlay-shown": {
 						"list-name": "On overlay shown",
 						"display-text": "On overlay shown",
